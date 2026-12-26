@@ -1,0 +1,3 @@
+{"id":1,"result":{"userAgent":"usage-meter","platformOs":"macos"}}
+{"id":2,"result":{"account":null,"requiresOpenaiAuth":true}}
+{"error":{"code":-32600,"message":"codex account authentication required to read rate limits"},"id":3}

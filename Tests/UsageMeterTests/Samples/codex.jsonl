@@ -1,0 +1,4 @@
+{"id":1,"result":{"userAgent":"usage-meter","platformOs":"macos"}}
+{"method":"account/updated","params":{"authMode":"chatgpt","planType":"pro_lite"}}
+{"id":3,"result":{"rateLimitsByLimitId":{"codex":{"limitId":"codex","limitName":null,"primary":{"usedPercent":9,"windowDurationMins":300,"resetsAt":1798815600},"secondary":{"usedPercent":48,"windowDurationMins":10080,"resetsAt":1799226000},"individualLimit":{"remainingPercent":79.6,"resetsAt":1799226000},"rateLimitReachedType":null},"other":{"limitId":"other","limitName":"Spark","primary":{"usedPercent":75,"windowDurationMins":43200,"resetsAt":1799226000},"secondary":null}},"rateLimitResetCredits":{"availableCount":2}}}
+{"id":2,"result":{"account":{"type":"chatgpt","email":"codex@example.com","planType":"pro_lite"},"requiresOpenaiAuth":true}}

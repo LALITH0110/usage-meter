@@ -1,0 +1,9 @@
+{
+  "type": "result",
+  "subtype": "success",
+  "is_error": false,
+  "num_turns": 0,
+  "total_cost_usd": 0,
+  "local_command": "usage",
+  "result": "Current session: 42% used · resets 3pm (UTC)\nCurrent week (all models): 61% used · resets Jan 4 at 9am (UTC)\nCurrent week (Opus): 18% used · resets Jan 4 at 9am (UTC)"
+}

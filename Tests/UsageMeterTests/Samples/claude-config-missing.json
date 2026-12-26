@@ -1,0 +1,11 @@
+{
+  "cachedUsageUtilization": {
+    "utilization": {
+      "limits": [
+        { "kind": "session", "resets_at": "2027-01-01T15:00:00+00:00" },
+        { "kind": "weekly_all", "percent_precise": 60.8 },
+        { "kind": "weekly_scoped", "percent": 5, "scope": {} }
+      ]
+    }
+  }
+}

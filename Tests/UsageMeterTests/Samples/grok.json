@@ -1,0 +1,9 @@
+{
+  "status": "ok",
+  "plan": "SuperGrok",
+  "period": "weekly",
+  "usedPercent": 36.7,
+  "resetsAt": "2027-01-04T09:00:00Z",
+  "payAsYouGo": { "mode": "limited", "usedCents": 250, "limitCents": 1000 },
+  "partialFailure": null
+}

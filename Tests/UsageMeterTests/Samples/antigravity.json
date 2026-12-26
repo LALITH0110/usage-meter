@@ -1,0 +1,23 @@
+{
+  "status": "SUCCESS",
+  "response": "Gemini Models\tWeekly Limit Remaining\t75%",
+  "num_turns": 0,
+  "command": {
+    "name": "usage",
+    "data": {
+      "groups": [
+        {
+          "name": "Gemini Models",
+          "buckets": [
+            { "id": "gemini-weekly", "window": "weekly", "remaining_fraction": 0.75, "reset_time": "2027-01-04T09:00:00Z" },
+            { "id": "gemini-5h", "window": "5h", "remaining_fraction": 1, "reset_time": "2027-01-01T15:00:00Z" }
+          ]
+        },
+        {
+          "name": "Claude and GPT models",
+          "buckets": [{ "id": "3p-weekly", "window": "weekly", "remaining_fraction": 1 }]
+        }
+      ]
+    }
+  }
+}

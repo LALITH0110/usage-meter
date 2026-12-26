@@ -1,0 +1,18 @@
+{
+  "numStartups": 12,
+  "oauthAccount": { "emailAddress": "work@example.com" },
+  "cachedUsageUtilization": {
+    "fetchedAtMs": 1798790400000,
+    "utilization": {
+      "limits": [
+        { "kind": "session", "percent": 42, "percent_precise": 41.3, "resets_at": "2027-01-01T15:00:00.123456+00:00", "scope": null },
+        { "kind": "weekly_all", "percent": 61, "percent_precise": 60.8, "resets_at": "2027-01-04T09:00:00+00:00", "scope": null },
+        {
+          "kind": "weekly_scoped", "percent": 18, "percent_precise": 17.2, "resets_at": "2027-01-04T09:00:00+00:00",
+          "scope": { "model": { "id": null, "display_name": "Opus" }, "surface": null }
+        }
+      ],
+      "extra_usage": { "is_enabled": true }
+    }
+  }
+}
